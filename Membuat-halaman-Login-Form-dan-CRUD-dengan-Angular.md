@@ -28,14 +28,23 @@
    ![5](https://user-images.githubusercontent.com/62318770/88632485-7ff28d80-d068-11ea-821b-f2a8ef414dcf.JPG)
 
 12. Hasil
+
    ![6](https://user-images.githubusercontent.com/62318770/88632487-808b2400-d068-11ea-9013-0d5cf2841e79.JPG)
+
    ![7](https://user-images.githubusercontent.com/62318770/88632492-8123ba80-d068-11ea-8192-aceb45920620.JPG)
+
    ![8](https://user-images.githubusercontent.com/62318770/88632495-81bc5100-d068-11ea-9215-8cab92415a4b.JPG)
+
    ![9](https://user-images.githubusercontent.com/62318770/88632496-81bc5100-d068-11ea-9e3d-2f4f3df8d372.JPG)
+
    ![10](https://user-images.githubusercontent.com/62318770/88632499-8254e780-d068-11ea-9eeb-511d9c2f65ee.JPG)
+
    ![11](https://user-images.githubusercontent.com/62318770/88632501-82ed7e00-d068-11ea-855d-f27b8209d1ca.JPG)
+
    ![12](https://user-images.githubusercontent.com/62318770/88632503-83861480-d068-11ea-9258-563f3f83be65.JPG)
+
    ![13](https://user-images.githubusercontent.com/62318770/88632505-841eab00-d068-11ea-8f2f-24afa39a92a2.JPG)
+
    ![14](https://user-images.githubusercontent.com/62318770/88632510-84b74180-d068-11ea-9340-447cf03fae84.JPG)
  
 
