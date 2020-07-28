@@ -13,7 +13,7 @@
 7. Membuat detail alamat di dalam folder buku alamat ( ng g c buku-alamat/detail-alamat )
 8. Membuat dialog konfirmasi di dalam folder buku alamat ( ng g c buku-alamat/dialog-konfirmasi )
 
-   ![WhatsApp Image 2020-07-26 at 09 52 01](https://user-images.githubusercontent.com/62318770/88622821-7103df00-d058-11ea-939c-53cbe5a349c0.jpeg)
+   ![WhatsApp Image 2020-07-26 at 09 54 59](https://user-images.githubusercontent.com/62318770/88632909-22127580-d069-11ea-9524-f3c069876ca9.jpeg)
 
 9. Tambahkan kode berikut di app-routing.module.ts untuk menciptakan url baru yang nanti akan mengarahkan ke komponen tertentu
 
